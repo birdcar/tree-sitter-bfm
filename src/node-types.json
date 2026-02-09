@@ -1,0 +1,146 @@
+[
+  {
+    "type": "body_line",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "directive_block",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "directive_body",
+          "named": true
+        },
+        {
+          "type": "directive_close",
+          "named": true
+        },
+        {
+          "type": "directive_open",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "directive_body",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "body_line",
+          "named": true
+        },
+        {
+          "type": "directive_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "directive_close",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "directive_name",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "directive_open",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "directive_name",
+            "named": true
+          }
+        ]
+      },
+      "params": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "directive_params",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "directive_params",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "key_value_param",
+          "named": true
+        },
+        {
+          "type": "positional_param",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "document",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "directive_block",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "@",
+    "named": false
+  },
+  {
+    "type": "@end",
+    "named": false
+  },
+  {
+    "type": "directive_name",
+    "named": true
+  },
+  {
+    "type": "key_value_param",
+    "named": true
+  },
+  {
+    "type": "positional_param",
+    "named": true
+  }
+]

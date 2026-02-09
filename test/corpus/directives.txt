@@ -1,0 +1,137 @@
+================================================================================
+Simple directive with no params
+================================================================================
+
+@callout
+Some content here
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Directive with key-value params
+================================================================================
+
+@callout type=warning title="Breaking Change"
+The API response format has changed.
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Directive with positional param (URL)
+================================================================================
+
+@embed https://www.youtube.com/watch?v=dQw4w9WgXcQ
+A classic internet moment.
+@endembed
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (positional_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Directive with empty body
+================================================================================
+
+@callout type=info
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Multiple directives in sequence
+================================================================================
+
+@callout type=info
+First callout.
+@endcallout
+@callout type=warning
+Second callout.
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name)))
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Directive with multiline body
+================================================================================
+
+@callout type=note
+First line of content.
+Second line of content.
+Third line of content.
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line)
+      (body_line)
+      (body_line))
+    (directive_close
+      name: (directive_name))))

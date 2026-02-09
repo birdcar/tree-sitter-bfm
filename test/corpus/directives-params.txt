@@ -1,0 +1,107 @@
+================================================================================
+Key-value param with unquoted value
+================================================================================
+
+@callout type=warning
+Content
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Key-value param with quoted value
+================================================================================
+
+@callout title="Hello World"
+Content
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Mixed key-value and positional params
+================================================================================
+
+@embed https://example.com title="My Video"
+Caption
+@endembed
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (positional_param)
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Quoted value with escaped quotes
+================================================================================
+
+@callout title="Say \"hello\""
+Content
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Multiple key-value params
+================================================================================
+
+@callout type=danger title="Critical" id=alert1
+Content
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)
+        (key_value_param)
+        (key_value_param)))
+    (directive_body
+      (body_line))
+    (directive_close
+      name: (directive_name))))

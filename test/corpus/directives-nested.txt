@@ -1,0 +1,63 @@
+================================================================================
+Nested directive (callout inside callout)
+================================================================================
+
+@callout type=warning
+@callout type=info
+Inner content
+@endcallout
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (directive_block
+        (directive_open
+          name: (directive_name)
+          params: (directive_params
+            (key_value_param)))
+        (directive_body
+          (body_line))
+        (directive_close
+          name: (directive_name))))
+    (directive_close
+      name: (directive_name))))
+
+================================================================================
+Embed inside callout
+================================================================================
+
+@callout type=note
+Check out this video:
+@embed https://example.com/video
+Caption text
+@endembed
+@endcallout
+
+--------------------------------------------------------------------------------
+
+(document
+  (directive_block
+    (directive_open
+      name: (directive_name)
+      params: (directive_params
+        (key_value_param)))
+    (directive_body
+      (body_line)
+      (directive_block
+        (directive_open
+          name: (directive_name)
+          params: (directive_params
+            (positional_param)))
+        (directive_body
+          (body_line))
+        (directive_close
+          name: (directive_name))))
+    (directive_close
+      name: (directive_name))))
