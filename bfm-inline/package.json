@@ -1,0 +1,24 @@
+{
+  "name": "tree-sitter-bfm-inline",
+  "version": "0.1.0",
+  "description": "Tree-sitter inline grammar for Birdcar Flavored Markdown",
+  "license": "MIT",
+  "main": "index.js",
+  "dependencies": {
+    "nan": "^2.18.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.0"
+  },
+  "scripts": {
+    "build": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.bfm.inline",
+      "file-types": [],
+      "highlights": "../queries/bfm_inline/highlights.scm"
+    }
+  ]
+}

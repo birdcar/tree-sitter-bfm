@@ -1,0 +1,149 @@
+[
+  {
+    "type": "inline",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "mention",
+          "named": true
+        },
+        {
+          "type": "task_marker",
+          "named": true
+        },
+        {
+          "type": "task_modifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "marker_state",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "mention",
+    "named": true,
+    "fields": {
+      "identifier": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "mention_identifier",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "task_marker",
+    "named": true,
+    "fields": {
+      "state": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "marker_state",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "task_modifier",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "modifier_key",
+            "named": true
+          }
+        ]
+      },
+      "value": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "modifier_value",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": " ",
+    "named": false
+  },
+  {
+    "type": "!",
+    "named": false
+  },
+  {
+    "type": "-",
+    "named": false
+  },
+  {
+    "type": "//",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "<",
+    "named": false
+  },
+  {
+    "type": ">",
+    "named": false
+  },
+  {
+    "type": "@",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "mention_identifier",
+    "named": true
+  },
+  {
+    "type": "modifier_key",
+    "named": true
+  },
+  {
+    "type": "modifier_value",
+    "named": true
+  },
+  {
+    "type": "o",
+    "named": false
+  },
+  {
+    "type": "x",
+    "named": false
+  }
+]
