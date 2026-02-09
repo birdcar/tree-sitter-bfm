@@ -1,0 +1,18 @@
+[package]
+name = "tree-sitter-bfm"
+version = "0.1.0"
+description = "Tree-sitter grammar for Birdcar Flavored Markdown"
+license = "MIT"
+repository = "https://github.com/birdcar/tree-sitter-bfm"
+edition = "2021"
+
+build = "bindings/rust/build.rs"
+
+[lib]
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[build-dependencies]
+cc = "1"

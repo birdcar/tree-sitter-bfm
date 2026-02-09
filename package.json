@@ -1,0 +1,36 @@
+{
+  "name": "tree-sitter-bfm",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Birdcar Flavored Markdown",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/birdcar/tree-sitter-bfm"
+  },
+  "license": "MIT",
+  "main": "bindings/node",
+  "keywords": [
+    "parser",
+    "tree-sitter",
+    "markdown",
+    "bfm"
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.0"
+  },
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "generate:inline": "cd bfm-inline && tree-sitter generate",
+    "generate:all": "npm run generate && npm run generate:inline",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.bfm",
+      "file-types": [],
+      "highlights": "queries/bfm/highlights.scm",
+      "folds": "queries/bfm/folds.scm",
+      "injections": "queries/bfm/injections.scm"
+    }
+  ]
+}

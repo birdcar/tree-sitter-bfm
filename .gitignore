@@ -1,0 +1,6 @@
+node_modules/
+build/
+target/
+*.log
+.build/
+# Do NOT ignore src/ — generated parser.c is committed for users without tree-sitter CLI
